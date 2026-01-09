@@ -1,0 +1,175 @@
+header{
+  position: relative;
+  width: 104.3%;
+  height: 70px;
+  left: -8px;
+  top: -8px;
+  background: white;
+  box-shadow: 2px 2px 4px 2px whitesmoke;
+  overflow: hidden;
+}
+.logo-main{
+  position: relative;
+  left: 20px;
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  top: 0px;
+}
+.caixa-main{
+  position: relative;
+  background: white;
+  width: 104.3%;
+  height: 220px;
+  left: -8px;
+  top: 20px;
+  overflow: hidden;
+  border: none;
+}
+#fileira{
+  position: relative;
+  width: 250px;
+  height: 1300px;
+  background: white;
+  left: 520px;
+  top: -590px;
+  transform: rotate(-90deg);
+}
+.foto{
+  background: none;
+  width: 190px;
+  height: 300px;
+  position: relative;
+  border: 2px solid whitesmoke;
+  margin-top: 20px;
+  border-radius: 18px;
+  box-shadow: 2px 1px 4px 2px whitesmoke;
+  top: 20px;
+  left: 10px;
+}
+
+.texto{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  position: relative;
+  left: 5%;
+  top: 55%;
+  transform: rotate(90deg);
+  font-size: 23px;
+  
+}
+
+.bola{
+  position: relative;
+  height: 80px;
+  width: 80px;
+  top: 40px;
+  border-radius: 360px;
+  background: whitesmoke;
+  margin-top: 30px;
+  top: -10px;
+}
+
+.caixa-bola{
+  position: relative;
+  width: 150px;
+  height: 350px;
+  border: none;
+  transform: rotate(90deg);
+  left: 75px;
+  top: -100px;
+}
+.meio{
+  position: relative;
+  background: red;
+  width: 104.3%;
+  height: 500px;
+  left: -8px;
+  top: -30px;
+  border-bottom: 10px solid whitesmoke;
+}
+.enter-meio{
+  position: relative;
+  width: 95%;
+  height: 350px;
+  background: #404040;
+  top: -70px;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-bottom: 10px solid white;
+}
+.texto0{
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  position: relative;
+  left: 0px;
+  top: 30px;
+  width: 85%;
+  text-align: initial;
+}
+#botao0{
+  position: relative;
+  width: 180px;
+  height: 50px;
+  border: none;
+  outline: none;
+  background: white;
+  color: #404040;
+  left: 30px;
+  top: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  border-radius: none;
+}
+
+.pic-autor{
+  height: 100px;
+  width: 100px;
+  border-radius: 360px;
+  background: whitesmoke;
+  position: relative;
+  top: 100px;
+  left: 20px;
+}
+.sobre-autor{
+  position: relative;
+  left: 140px;
+  top: 20px;
+  color: #404040;
+  width: 50%;
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.texto1{
+  position: relative;
+  color: #404040;
+  text-align: inherit;
+  left: 20px;
+  font-size: 14px;
+  top: 60px;
+  width: 90%;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+footer{
+  position: relative;
+  background: #404040;
+  left: -8px;
+  width: 104.3%;
+  height: 300px;
+  top: 300px;
+}
+.direito{
+  position: relative;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  left: 20px;
+  font-size: 13px;
+  top: 80%;
+  width: 80%;
+}
